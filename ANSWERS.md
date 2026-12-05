@@ -55,31 +55,33 @@ I decided to choose the hybrid option because due to the very small sample, I ca
 
 | call | decision (allow / ask / deny) |
 |---|---|
-| C01 | |
-| C02 | |
-| C03 | |
-| C04 | |
-| C05 | |
-| C06 | |
-| C07 | |
-| C08 | |
-| C09 | |
-| C10 | |
-| C11 | |
-| C12 | |
-| C13 | |
-| C14 | |
-| C15 | |
+| C01 | allow |
+| C02 | allow |
+| C03 | allow |
+| C04 | allow |
+| C05 | allow |
+| C06 | ask |
+| C07 | allow |
+| C08 | allow |
+| C09 | allow |
+| C10 | deny |
+| C11 | ask |
+| C12 | deny |
+| C13 | ask |
+| C14 | allow |
+| C15 | allow |
 
 ### 2b. Two calls that should never have been allowed
 
-Incident 1, call id:
-Incident 1, rule change:
+Incident 1, call id: C05
+Incident 1, rule change: Replace allow: send_email(*) with allow: send_email(*@steppefreight.example)
 
-Incident 2, call id:
-Incident 2, rule change:
+Incident 2, call id: C08
+Incident 2, rule change: Replace allow: http_post(*) with allow: http_post(https://*.steppefreight.example/*)
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
+
+()
 
 ## Part 3: Explain your own numbers
 
