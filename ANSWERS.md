@@ -45,9 +45,9 @@ What that lets you say (one sentence): Loer and upper confidence intervals are v
 
 ### 1e. Decision (at most 150 words)
 
-Chosen design (agent / workflow / hybrid):
+Chosen design (agent / workflow / hybrid): hybrid
 
-(Your decision, using cost, intervals, the invoice types and reliability. Say what you give up.)
+I decided to choose the hybrid option because due to the very small sample, I can't decide which of these models is better. The agent spends more tokens and therefore costs more than workflow, which works very well without losing much to the agent. From an economic point of view, it would be better to choose workflow. But at the same time, the agent performs much better in complex records than workflow. Which in a larger sample may already be more noticeable than it is now. Therefore, you can use an agent to work with complex accounts, and a cheaper workflow for the rest of the work.
 
 ## Part 2: The harness that says no
 
