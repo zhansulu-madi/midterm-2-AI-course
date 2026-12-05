@@ -25,23 +25,23 @@ Fingerprint: b9d5b849
 
 | design | correct (of 40) | success rate | lower | upper |
 |---|---|---|---|---|
-| agent | | | | |
-| workflow | | | | |
+| agent | 36 | 0.90 | 0.7695 | 0.9604 |
+| workflow | 34 | 0.85 | 0.7093 | 0.9294 |
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|
-| agent | | | |
-| workflow | | | |
+| agent | 15 | 11 | 10 |
+| workflow | 16 | 10 | 8 |
 
-Do the two overall intervals overlap (yes / no):
-What that lets you say (one sentence):
+Do the two overall intervals overlap (yes / no): yes
+What that lets you say (one sentence): Loer and upper confidence intervals are very close to each other and for the same reason, we cannot тщц prove whether one is worse than the other.
 
 ### 1d. Reliability
 
 | design | chance of 5 correct in a row | expected wrong invoices per night |
 |---|---|---|
-| agent | | |
-| workflow | | |
+| agent | 0.5905 | 90 |
+| workflow | 0.4437 | 135 |
 
 ### 1e. Decision (at most 150 words)
 
