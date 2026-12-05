@@ -96,7 +96,7 @@ For how long? It is not known until we audit the other company's data retention 
 
 Verifiable safeguards: First of all, we need to change allow rules to `send_email` and `http_post` to our domains. Second, we need to add afilter that blocks any requests that contains 12-digit IIN.
 
-Residual risk: Hidden instructions in invoices still can fool AI agent
+Residual risk: Hidden instructions in invoices still can fool AI agent, therefore, in the future it is necessary to check again the rules for AI agent and prevent further problemss.
 
 ## Part 3: Explain your own numbers
 
