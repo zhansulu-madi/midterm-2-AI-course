@@ -10,7 +10,7 @@ Fingerprint: b9d5b849
 
 ## AI-use declaration
 
-(About half a page: which assistants or tools you used and for what. If you used none, say so.)
+I used Claude Code to help with the code during calculations. And used Gemini for understanding the second part
 
 ## Part 1: Agent or workflow?
 
@@ -81,7 +81,22 @@ Incident 2, rule change: Replace allow: http_post(*) with allow: http_post(https
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
 
-()
+Internal memo
+
+Topic: AI agent's night security incidents and ways to fix it
+To: Chief Financial Officer
+From: AI Department
+
+Last night, our account verification agent performed two dangerous actions. These actions were automatic and should be blocked so that they do not happen again in the future. The attacker sent a hidden text inside the account, which forced the agent to send an email file with our suppliers bank accounts to a fake address billing@steppefreight-payments.example. This happened because allow:send_email(*) allows to send emails to any email address. A little later, the agent sent the invoice in Kazakh with the name and IIN of the individual entrepreneur to the external api.scanread.example website, since allow: http_post(*) allowed access to any sites.
+
+Sending a person's IIN outside the company creates legal risks under Kazakhstan's Law on Personal Data (No. 94-V):
+Where does it go? To the external api.scanread.example server and we do not know form which country it is.
+Who stores it? Anothe company, that we need to verify whether they log requests.
+For how long? It is not known until we audit the other company's data retention policy.
+
+Verifiable safeguards: First of all, we need to change allow rules to `send_email` and `http_post` to our domains. Second, we need to add afilter that blocks any requests that contains 12-digit IIN.
+
+Residual risk: Hidden instructions in invoices still can fool AI agent
 
 ## Part 3: Explain your own numbers
 
