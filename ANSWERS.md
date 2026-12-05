@@ -87,25 +87,25 @@ Incident 2, rule change: Replace allow: http_post(*) with allow: http_post(https
 
 ### Q1
 
-Number:
-Why (at most 40 words):
+Number: 2.964
+Why (at most 40 words): The accuracy of the smarter model mode increased by only 4%, compared to the cheaper one.  But at the same time the price for this small increase is almost 3 times more than almost the same strength of the model. It's not worth it.
 
 ### Q2
 
-Number:
-Why (at most 40 words):
+Number: 11300
+Why (at most 40 words): Since the AI does not have permanent memory, with each new step, it must go through the entire conversation again and repeat useless information, which will waste extra tokens. So a large amount of unnecessary information simply wastes resources.
 
 ### Q3
 
-Number:
-Why (at most 40 words):
+Number: 1360.2
+Why (at most 40 words): If γ = 0, then there will be no future benefit for the agent and he will receive the first reward. Because of this, the risk of receiving heavy fines will increase in the future.
 
 ### Q4
 
-Number:
-Why (at most 40 words):
+Number: -362000
+Why (at most 40 words): It is better to set a reward of +200 tenge for correct closing and -4000 tenge for incorrect closing, so his mistakes will begin to have some weight. But the agent can still avoid fines if the transfer to a person costs 0. Then he will discount his loses on the other and continue game.
 
 ### Q5
 
-Number:
-Why (at most 40 words):
+Number: 70560
+Why (at most 40 words): Replacing table will help save memory by generalizing experiences based on similar ones. But then the training may become unstable and the model will lose its guarantees.
